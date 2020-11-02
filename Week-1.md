@@ -1,11 +1,10 @@
-Document what you have learned by creating a research section of your GitHub repository.
+On week1, I have learned: 
+* How to create custom labels on github
+* Project section of github
+* Wiki section of github
+* Wikidata and how does Wikipedia uses it. 
 
-***
 
-Notes:
-
-* Use Wiki Markdown language and use your own words!
-* Maintaining your Wiki will be a constant part of this course.
 
 
 
@@ -21,5 +20,5 @@ Notes:
 8. Create issues and assign them to the appropriate persons - 3m
 9. Apply for a Twitter Developer account. - 25m
 10. Study git - 45m
-11- Examine Wikidata - 25m
-12 Document - 10m
+11. Examine Wikidata - 25m
+12. Document - 10m
