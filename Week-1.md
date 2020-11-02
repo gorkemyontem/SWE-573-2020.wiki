@@ -22,3 +22,5 @@ On week1, I have learned:
 10. Study git - 45m
 11. Examine Wikidata - 25m
 12. Document - 10m
+
+## Total: 141 minutes
