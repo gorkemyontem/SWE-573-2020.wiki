@@ -17,3 +17,5 @@ Notes:
 4. Send github repo URL to @uskudarli - 2m
 5. Add @uskudarli as a contributer to the repo - 2m
 6. Modify the readme part of your repository to describe the nature of your repository. - 5m
+7. Customize the “issues” by specializing them, such as the types and colors of tags. - 5m
+8. Create issues and assign them to the appropriate persons - 3m
