@@ -27,3 +27,10 @@ Requirements Elicitation
 * Is there any bounds to relate the Covid data with others? What should be the bounds?
 
 * Is there any UI will be developped
+
+# WEEKLY EFFORT SUMMARY
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Write Elicitation                                                                    | 30m    | Task         | 1    |
+| Twitter account application                                                          | 30m    | Task         | 1    |
+## Total: 60 minutes
