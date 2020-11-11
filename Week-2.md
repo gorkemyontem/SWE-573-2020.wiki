@@ -1,10 +1,22 @@
 Requirements Elicitation 
 
+
+
+
+
 * What “points of pain” are we trying to alleviate with this project? 
 
 * What are the points of pain that caused us to consider the project?
 
 * Who are the primary people/roles that are feeling this pain?
+
+* Why do you think you will extract this information from social media?
+
+* What kind of visualizations do you think it's necessary 
+
+* How often do you need to fetch updated data? + Add a custom sidebar 
+
+* Do you need your users to have access based on the data and their location?
 
 * Why does this problem exist?
 
@@ -26,7 +38,9 @@ Requirements Elicitation
 
 * Is there any bounds to relate the Covid data with others? What should be the bounds?
 
-* Is there any UI will be developped
+* Is there any UI will be developed
+
+* Do you need mobile browser compatibility
 
 # WEEKLY EFFORT SUMMARY
 | Task                                                                                 | Effort | Type of Work | Week |
