@@ -43,3 +43,6 @@
 1. All charts changes accordingly 
 
 # Mockups
+![](https://github.com/gorkemyontem/SWE-573-2020/blob/main/register.png)
+![](https://github.com/gorkemyontem/SWE-573-2020/blob/main/login.png)
+![](https://github.com/gorkemyontem/SWE-573-2020/blob/main/dashboard.png)
