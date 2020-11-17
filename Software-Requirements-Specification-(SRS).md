@@ -1,2 +1,2 @@
-#Functional Requirements
-#Non-Functional Requirements
+# Functional Requirements
+# Non-Functional Requirements
