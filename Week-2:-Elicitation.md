@@ -45,6 +45,6 @@ Requirements Elicitation
 # WEEKLY EFFORT SUMMARY
 | Task                                                                                 | Effort | Type of Work | Week |
 |--------------------------------------------------------------------------------------|--------|--------------|------|
-| Write Elicitation                                                                    | 30m    | Task         | 1    |
-| Twitter account application                                                          | 30m    | Task         | 1    |
+| Write Elicitation                                                                    | 30m    | Task         | 2    |
+| Twitter account application                                                          | 30m    | Task         | 2    |
 ## Total: 60 minutes
