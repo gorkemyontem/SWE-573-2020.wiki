@@ -3,3 +3,24 @@ Welcome to the SWE-573-2020 wiki!
 You may find the software requirements elicitation [here](https://github.com/gorkemyontem/SWE-573-2020/wiki/Week-2)
 
 You may find the software requirements specification (SRS) v1.0 [here](https://github.com/gorkemyontem/SWE-573-2020/wiki/Software-Requirements-Specification-(SRS)-v1.0)
+
+# WEEKLY EFFORT SUMMARY
+
+## Week1
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Create Trello                                                                        | 10m    | Task         | 1    |
+| Find timer extension                                                                 | 4m     | Task         | 1    |
+| Create Github repo                                                                   | 5m     | Task         | 1    |
+| Send github repo URL to @uskudarli                                                   | 2m     | Task         | 1    |
+| Add @uskudarli as a contributer to the repo                                          | 2m     | Task         | 1    |
+| Modify the readme part of your repository to describe the nature of your repository. | 5m     | Task         | 1    |
+| Customize the “issues” by specializing them, such as the types and colors of tags.   | 5m     | Task         | 1    |
+| Create issues and assign them to the appropriate persons                             | 3m     | Task         | 1    |
+| Apply for a Twitter Developer account.                                               | 25m    | Task         | 1    |
+| Study git                                                                            | 45m    | Task         | 1    |
+| Examine Wikidata                                                                     | 25m    | Task         | 1    |
+| Document                                                                             | 10m    | Task         | 1    |
+- Total: 141 minutes
+
+## Week2
