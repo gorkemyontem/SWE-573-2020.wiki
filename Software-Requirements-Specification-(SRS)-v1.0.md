@@ -9,8 +9,13 @@
 - [System Features and Requirements](#system-features-and-requirements)
    * [General Features](#general-features)
    * [Functional Requirements](#functional-requirements)
+     + [Authentication System](#authentication-system)
+     + [Crawling](#crawling)
+     + [Querying](#querying)
+     + [Visualization](#visualization)
    * [Non-functional Requirements](#non-functional-requirements)
-
+   * [Scenarios](#scenarios)
+   * [Mockups](#mockups)
 # Introduction
 Sentiment Analyser is an open-source project for sentiment analysis. It extracts public information from various API and visualizes the data. It is made for scientists by developers. 
 
