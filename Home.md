@@ -26,6 +26,23 @@ You may find the software requirements specification (SRS) v1.0 [here](https://g
 ## Week2
 | Task                                                                                 | Effort | Type of Work | Week |
 |--------------------------------------------------------------------------------------|--------|--------------|------|
-| Write Elicitation                                                                    | 30m    | Task         | 1    |
-| Twitter account application                                                          | 30m    | Task         | 1    |
+| Write Elicitation                                                                    | 30m    | Task         | 2    |
+| Twitter account application                                                          | 30m    | Task         | 2    |
 - Total: 60 minutes
+
+## Week3
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Functional Requirements                                                              | 90m    | Task         | 3    |
+| Non-Functional Requirements                                                          | 30m    | Task         | 3    |
+| Scenario                                                                             | 15m    | Task         | 3    |
+| Mockups                                                                              | 60m    | Task         | 3    |
+- Total: 195 minutes
+
+## Week4 
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Django E-Learning Video                                                              | 180m   | Task         | 4    |
+| Django Tutorial                                                                      | 120m   | Task         | 4    |
+| SRS V1.0                                                                             | 120m   | Task         | 4    |
+- Total: 420 minutes
