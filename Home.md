@@ -24,3 +24,8 @@ You may find the software requirements specification (SRS) v1.0 [here](https://g
 - Total: 141 minutes
 
 ## Week2
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Write Elicitation                                                                    | 30m    | Task         | 1    |
+| Twitter account application                                                          | 30m    | Task         | 1    |
+- Total: 60 minutes
