@@ -14,6 +14,31 @@
    * [System Features](#)
    * [Non-functional Requirements](#)
 
+# Introduction
+
+Sentiment Analyser is an open-source project for sentiment analysis. It extracts public information from various API and visualizes the data. It is made for scientists by developers. 
+
+# Purpose
+The purpose of Sentiment Analyser Software Requirements Specification (SRS) is to describe the software requirements for Sentiment Analyser. It is intended to serve as a basis for the development and a bridge between the developers and the stakeholders. 
+
+The purpose of the current version of the SRS document is to clarify, validate and verify the requirements for the next steps. The SRS captures and describes the desired behavior of the end product in a wide range of situations and its potential derivatives.
+
+
+# Intended Audience
+
+
+# Definitions
+BR = Business Rules
+CO = Design and Implementation Constraints
+CR = Capacity Requirements
+IR = Interoperability Requirements
+OE = Operating Environment
+RR = Robustness Requirements
+ScaR = Scalability Requirements
+SR = Security Requirements
+SupR = Supportability Requirements
+UD = User Documentation
+UR = Usability Requirements
 # Functional Requirements
 
 ## General 
