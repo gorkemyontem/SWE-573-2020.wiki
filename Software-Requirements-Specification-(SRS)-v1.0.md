@@ -5,7 +5,6 @@
 - [Intended Use](#IntendedUse)
 - [Scope](#scope)
 - [Definitions](#definitions)
-- [Overall Description](#overall)
 - [User Needs](#user)
 - [Assumptions and Dependencies](#assumptions)
 - [System Features and Requirements](#definitions)
@@ -15,17 +14,21 @@
    * [Non-functional Requirements](#)
 
 # Introduction
-
 Sentiment Analyser is an open-source project for sentiment analysis. It extracts public information from various API and visualizes the data. It is made for scientists by developers. 
 
 # Purpose
 The purpose of Sentiment Analyser Software Requirements Specification (SRS) is to describe the software requirements for Sentiment Analyser. It is intended to serve as a basis for the development and a bridge between the developers and the stakeholders. 
 
-The purpose of the current version of the SRS document is to clarify, validate and verify the requirements for the next steps. The SRS captures and describes the desired behavior of the end product in a wide range of situations and its potential derivatives.
-
+The purpose of the current version of the SRS document is to clarify, validate, and verify the requirements for the next steps. The SRS captures and describes the desired behavior of the end product in a wide range of situations and its potential derivatives.
 
 # Intended Audience
+This project is a SaaS (Software as a service) application that is intended to use by scientists. 
+ 
+# Intended Use
+This project will collect information from Reddit about specified keywords for the English language on a specified date range, analyzes the data, and shows the trends, semantics, and data visualizations. It is intended to use data scientists mostly and give them a tool that they could do quick analysis depending on the keyword that they specified.
 
+# Scope
+This SaaS application will collect data from Reddit API and visualize the data. The data will also be able to filtered by several filters for a better user experience. For initial purposes, this project focused on Reddit API and no other API integration is intended at this time. This projects also follow the limitations of the API and it is limited by the request limits of Reddit API. SQLite will be used as a database technology. No cache mechanism or performance optimization system will be implemented in the initial version of this project. 
 
 # Definitions
 BR = Business Rules
@@ -39,6 +42,7 @@ SR = Security Requirements
 SupR = Supportability Requirements
 UD = User Documentation
 UR = Usability Requirements
+
 # Functional Requirements
 
 ## General 
