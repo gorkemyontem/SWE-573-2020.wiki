@@ -1,5 +1,5 @@
 # Table of Contents
-- [Introduction](#Introduction)
+- [Introduction](#introduction)
 - [Purpose](#purpose)
 - [Intended Audience](#Intended)
 - [Intended Use](#IntendedUse)
