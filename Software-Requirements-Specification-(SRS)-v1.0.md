@@ -34,17 +34,17 @@ This project will collect information from Reddit about specified keywords for t
 This SaaS application will collect data from Reddit API and visualize the data. For the sake of the project only Covid Related posts will be considered as sources. The data will also be able to filtered by several filters for a better user experience. For initial purposes, this project focused on Reddit API only. No other API integration is intended at this time. This projects also follow the limitations of the API and it is limited by the request limits of Reddit API. SQLite will be used as a database technology. No cache mechanism or performance optimization system will be implemented in the initial version of this project. 
 
 # Definitions
-BR = Business Rules
-CO = Design and Implementation Constraints
-CR = Capacity Requirements
-IR = Interoperability Requirements
-OE = Operating Environment
-RR = Robustness Requirements
-ScaR = Scalability Requirements
-SR = Security Requirements
-SupR = Supportability Requirements
-UD = User Documentation
-UR = Usability Requirements
+BR = Business Rules  
+CO = Design and Implementation Constraints  
+CR = Capacity Requirements  
+IR = Interoperability Requirements  
+OE = Operating Environment  
+RR = Robustness Requirements  
+ScaR = Scalability Requirements  
+SR = Security Requirements  
+SupR = Supportability Requirements  
+UD = User Documentation  
+UR = Usability Requirements  
 
 # Assumptions and Dependencies
 The project is not intended for the production environment. 
