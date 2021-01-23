@@ -50,16 +50,15 @@ You may find the software requirements specification (SRS) v1.0 [here](https://g
 ## Week5
 | Task                                                                                 | Effort | Type of Work | Week |
 |--------------------------------------------------------------------------------------|--------|--------------|------|
-| Django E-Learning Video                                                              | 180m   | Task         | 4    |
-
-- Total: XX minutes
+| Python E-Learning Video                                                              | 120m   | Task         | 4    |
+| Docker E-Learning Video                                                              | 180m   | Task         | 4    |
+- Total: 300 minutes
 
 ## Week6
 | Task                                                                                 | Effort | Type of Work | Week |
 |--------------------------------------------------------------------------------------|--------|--------------|------|
-| Django E-Learning Video                                                              | 180m   | Task         | 4    |
-
-- Total: XX minutes
+| Docker Tutorial                                                                      | 180m   | Task         | 4    |
+- Total: 180 minutes
 
 ## Week7
 | Task                                                                                 | Effort | Type of Work | Week |
