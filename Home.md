@@ -46,3 +46,59 @@ You may find the software requirements specification (SRS) v1.0 [here](https://g
 | Django Tutorial                                                                      | 120m   | Task         | 4    |
 | SRS V1.0                                                                             | 120m   | Task         | 4    |
 - Total: 420 minutes
+
+## Week5
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Django E-Learning Video                                                              | 180m   | Task         | 4    |
+
+- Total: XX minutes
+
+## Week6
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Django E-Learning Video                                                              | 180m   | Task         | 4    |
+
+- Total: XX minutes
+
+## Week7
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Django E-Learning Video                                                              | 180m   | Task         | 4    |
+
+- Total: XX minutes
+
+## Week8
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Django E-Learning Video                                                              | 180m   | Task         | 4    |
+
+- Total: XX minutes
+
+## Week9
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Django E-Learning Video                                                              | 180m   | Task         | 4    |
+
+- Total: XX minutes
+
+## Week10
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Django E-Learning Video                                                              | 180m   | Task         | 4    |
+
+- Total: XX minutes
+
+## Week11
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Django E-Learning Video                                                              | 180m   | Task         | 4    |
+
+- Total: XX minutes
+
+## Week12
+| Task                                                                                 | Effort | Type of Work | Week |
+|--------------------------------------------------------------------------------------|--------|--------------|------|
+| Django E-Learning Video                                                              | 180m   | Task         | 4    |
+
+- Total: XX minutes
