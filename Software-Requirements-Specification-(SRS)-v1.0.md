@@ -71,9 +71,7 @@ The duration of the project is limited by the end of SWE 573 course.
 ### Querying
 * Users will be able to query with keywords
 * Users will be able to filter by date range
-* Users will be able to filter data by country, gender, and age
-* The response will contain total numbers 
-* A pagination system should be built
+* Users will be able to filter by rho and probability
 
 ### Visualization 
 * A dashboard will be built
@@ -94,6 +92,6 @@ The duration of the project is limited by the end of SWE 573 course.
 1. All charts changes accordingly 
 
 ## Mockups
-![](https://github.com/gorkemyontem/SWE-573-2020/blob/main/register.png)
-![](https://github.com/gorkemyontem/SWE-573-2020/blob/main/login.png)
-![](https://github.com/gorkemyontem/SWE-573-2020/blob/main/dashboard.png)
+![](https://github.com/gorkemyontem/SWE-573-2020/blob/main/docs/register.png)
+![](https://github.com/gorkemyontem/SWE-573-2020/blob/main/docs/login.png)
+![](https://github.com/gorkemyontem/SWE-573-2020/blob/main/docs/dashboard.png)
