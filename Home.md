@@ -116,3 +116,15 @@ You may find the software requirements specification (SRS) v1.0 [here](https://g
 
 - Total: 420 minutes
 
+## Week12
+| Task                                                                                 | Effort | Type of Work |
+|--------------------------------------------------------------------------------------|--------|--------------|
+| Frontend UX                                                                          | 180m   | Task         |
+| Visualisation (Network Graph)                                                        | 720m   | Task         |
+| Data Crawling                                                                        | 120m   | Task         |
+| Travis CI                                                                            | 260m   | Task         |
+| Heroku Deployment                                                                    | 160m   | Task         |
+
+- Total: 1440 minutes
+
+
